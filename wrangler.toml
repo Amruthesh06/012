@@ -1,0 +1,5 @@
+name = "charmine-studio-catlog"
+main = ".vercel/output/functions/index.js"
+compatibility_flags = ["nodejs_compat"]
+
+type = "javascript"
